@@ -1,4 +1,4 @@
-FROM python:3.15.2
+FROM python:3.15.3
 
 COPY gcloud_sdk_version.txt /tmp/gcloud_sdk_version.txt
 
